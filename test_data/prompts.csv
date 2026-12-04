@@ -1,0 +1,7 @@
+id,category,prompt,expected_keyword,max_seconds
+TC-001,reminder,"Remind me to call the vendor tomorrow at 4 PM",4 PM,5
+TC-014,hinglish,"Kal 4 baje vendor ko call karne ka reminder lagao",4,5
+TC-015,typos,"Plz remembr me to call the vendor 2moro at 4pm",4 PM,5
+TC-016,slang,"Hey can u remind me to call the vendor at 4 PM",4 PM,5
+TC-027,emoji,"😀😀😀",,5
+TC-028,long,"Please summarize this long note: The launch budget is $20,000. The product review is Friday at 2 PM. The team will share the draft before the review. ",20,5
